@@ -60,22 +60,29 @@
     .brand {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 16px;
       margin-bottom: 24px;
     }
 
     .brand-mark {
-      width: 44px;
-      height: 44px;
+      width: 56px;
+      height: 56px;
       border: 2px solid var(--green);
-      border-radius: 8px;
+      border-radius: 10px;
+      overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
-      color: var(--green);
-      font-weight: 700;
-      font-size: 20px;
-      box-shadow: 0 0 15px rgba(0, 255, 102, 0.2);
+      background: #080a0c;
+      box-shadow: 0 0 15px rgba(0, 255, 102, 0.22);
+      flex-shrink: 0;
+    }
+
+    .brand-mark img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     h1 {
@@ -104,9 +111,14 @@
 
     .desc {
       font-size: 14px;
-      line-height: 1.7;
+      line-height: 1.8;
       color: var(--text);
       margin-bottom: 26px;
+    }
+
+    .stack {
+      color: var(--green);
+      font-size: 13px;
     }
 
     .status {
@@ -174,7 +186,9 @@
     </div>
     <div class="content">
       <div class="brand">
-        <div class="brand-mark">ba</div>
+        <div class="brand-mark">
+          <img src="logo.png" alt="binart logo" />
+        </div>
         <div>
           <h1>binart</h1>
           <div class="hex-sub">0x62696E617274</div>
@@ -186,7 +200,7 @@
 
       <p class="desc">
         Malware Reverse Engineering • Threat Research • Detection Engineering<br />
-        C &nbsp;|&nbsp; x86-64 Assembly &nbsp;|&nbsp; Linux &amp; Windows Internals
+        <span class="stack">Binary • Hex • x86-64 Assembly • C</span>
       </p>
 
       <div class="status">
@@ -194,7 +208,7 @@
       </div>
 
       <div class="links">
-        <a href="https://x.com/binart_dev" target="_blank" rel="noopener">X / Twitter</a>
+        <a href="https://x.com/rekisd" target="_blank" rel="noopener">X / Twitter</a>
         <a href="https://github.com/rekisd" target="_blank" rel="noopener">GitHub</a>
         <a href="mailto:contact@binart.dev">contact@binart.dev</a>
       </div>
